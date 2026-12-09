@@ -17,13 +17,15 @@ Diseño interfaces pensando en las personas que las usan y las construyo con HTM
 
 ---
 
-### 🙋‍♀️ Sobre mí
+### Sobre mí
 
 - 🎓 Estudio en la Facultad de Matemáticas de la UADY (Mérida, Yucatán).
 - 🎨 Me interesa el **diseño UI/UX** y el **desarrollo frontend con JavaScript**.
 - 🔍 Soy curiosa: antes de escribir código quiero entender el problema y a quién le sirve la solución.
 - 🌱 Ahora mismo estoy aprendiendo: *JavaScript moderno y prototipado en Figma*.
-- 🤝 Busco **prácticas profesionales** donde pueda aprender de un equipo y aportar desde el primer día.
+- 📚 Estoy abierta a aprender cosas nuevas, y lo hago por interés propio, no solo porque me lo pidan.
+- 🤝 Soy amigable y empatizo con mis compañeros; disfruto trabajar en equipo.
+- 💼 Busco **prácticas profesionales** donde pueda aprender de un equipo y aportar desde el primer día.
 
 ### 🛠️ Herramientas y tecnologías
 
@@ -46,16 +48,16 @@ Diseño interfaces pensando en las personas que las usan y las construyo con HTM
 
 ---
 
-### 🚀 Proyectos destacados
+### Proyectos destacados
 
 | Proyecto | Qué es | Mi aporte | Tecnologías |
 |---|---|---|---|
-| 💌 **Invitaciones web** | Prototipo de invitaciones digitales (3 demos: boda, XV años y evento) con cuenta regresiva, animaciones, música y confirmación por WhatsApp. | Diseño y desarrollo completo. | HTML, CSS, JavaScript |
-| 🎓 **[Nexus FMAT](https://github.com/cesardzul-byte/nexus-fmat)** | Sistema web de asesorías entre estudiantes: agenda de sesiones, validación de horarios y panel de estadísticas. | **Interfaz y pruebas de usuario.** | PHP 8, MySQL, HTML, CSS, JavaScript |
-| 🔧 **[Sistema de Ferretería](https://github.com/ALEXANDER242164/sistema-gestion-ferreteria)** | Sistema web de inventario y ventas con patrones de diseño (Strategy, MVC). | _Describe tu parte aquí._ | Java, Spring Boot, JavaScript |
-| 🛒 **[Sistema de Abarrotes (refactorización)](https://github.com/Luis-villanueva-valdivia/SistemaGestionAbarrotes)** | Refactorización de una app de escritorio de inventario y ventas sin cambiar su comportamiento. | Movimiento de funciones entre objetos, diagrama de clases y Javadoc. | Java, JavaFX, SQLite |
-| 🌽 **[La Última Milpa](https://github.com/cesardzul-byte/LaUltimaMilpa)** *(prototipo en progreso)* | Juego de supervivencia día/noche en una milpa maya de Yucatán. | **Arte:** guía de estilo visual y recursos gráficos. | Godot 4 |
-| ✨ **Animación en Figma** | Práctica de prototipo animado. | Diseño y animación. | Figma |
+| **Invitaciones web** | Prototipo de invitaciones digitales (3 demos: boda, XV años y evento) con cuenta regresiva, animaciones, música y confirmación por WhatsApp. | Diseño y desarrollo completo. | HTML, CSS, JavaScript |
+| **[Nexus FMAT](https://github.com/cesardzul-byte/nexus-fmat)** | Sistema web de asesorías entre estudiantes: agenda de sesiones, validación de horarios y panel de estadísticas. | **Interfaz y pruebas de usuario.** | PHP 8, MySQL, HTML, CSS, JavaScript |
+| **[Sistema de Ferretería](https://github.com/ALEXANDER242164/sistema-gestion-ferreteria)** | Sistema web de inventario y ventas con patrones de diseño (Strategy, MVC). | _Describe tu parte aquí._ | Java, Spring Boot, JavaScript |
+| **[Sistema de Abarrotes (refactorización)](https://github.com/Luis-villanueva-valdivia/SistemaGestionAbarrotes)** | Refactorización de una app de escritorio de inventario y ventas sin cambiar su comportamiento. | Movimiento de funciones entre objetos, diagrama de clases y Javadoc. | Java, JavaFX, SQLite |
+| **[La Última Milpa](https://github.com/cesardzul-byte/LaUltimaMilpa)** *(prototipo en progreso)* | Juego de supervivencia día/noche en una milpa maya de Yucatán. | **Arte:** guía de estilo visual y recursos gráficos. | Godot 4 |
+| **Animación en Figma** | Práctica de prototipo animado. | Diseño y animación. | Figma |
 
 ---
 
