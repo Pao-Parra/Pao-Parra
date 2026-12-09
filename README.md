@@ -41,7 +41,7 @@ Diseño interfaces pensando en las personas que las usan y las construyo con HTM
 
 | Proyecto | Qué es | Mi aporte | Tecnologías |
 |---|---|---|---|
-| **[Invitaciones web](https://github.com/Pao-Parra/invitaciones_web-portafolio)** | Prototipo de invitaciones digitales para bodas, XV años y eventos, con cuenta regresiva, animaciones, música y confirmación por WhatsApp. | Diseño y desarrollo completo. | HTML, CSS, JavaScript |
+| **[Invitaciones web](https://github.com/Pao-Parra/invitaciones_web_portafolio)** | Prototipo de invitaciones digitales para bodas, XV años y eventos, con cuenta regresiva, animaciones, música y confirmación por WhatsApp. | Diseño y desarrollo completo. | HTML, CSS, JavaScript |
 | **[Nexus FMAT](https://github.com/cesardzul-byte/nexus-fmat)** | Sistema web de asesorías entre estudiantes: agenda de sesiones, validación de horarios y panel de estadísticas. | **Interfaz y pruebas de usuario.** | PHP 8, MySQL, HTML, CSS, JavaScript |
 | **[Sistema de Ferretería](https://github.com/ALEXANDER242164/sistema-gestion-ferreteria)** | Sistema web de inventario y ventas con patrones de diseño (Strategy, MVC). | Análisis del sistema y diagramas UML (participé con la cuenta @Pao-x). | UML, Java, Spring Boot |
 | **[Sistema de Abarrotes (refactorización)](https://github.com/Luis-villanueva-valdivia/SistemaGestionAbarrotes)** | Refactorización de una app de escritorio de inventario y ventas sin cambiar su comportamiento. | Movimiento de funciones entre objetos, diagrama de clases y Javadoc. | Java, JavaFX, SQLite |
