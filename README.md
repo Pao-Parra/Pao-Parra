@@ -11,7 +11,6 @@ Diseño interfaces pensando en las personas que las usan y las construyo con HTM
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paola-parra-canche-ba5851324)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paolalparrac@gmail.com)
-[![Invitaciones web](https://img.shields.io/badge/Invitaciones_web-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/Pao-Parra/invitaciones_web-portafolio)
 
 </div>
 
