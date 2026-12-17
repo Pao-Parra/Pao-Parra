@@ -29,13 +29,10 @@ Diseño interfaces pensando en las personas que las usan y las construyo con HTM
 ### Herramientas y tecnologías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,html,css,js&theme=light" alt="Figma, HTML, CSS, JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=figma,html,css,js&theme=light" alt="Figma, HTML, CSS, JavaScript"/><img src="iconos/claude.svg" alt="Claude" height="48"/>
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=php,mysql,java,godot,git,github&theme=light" alt="PHP, MySQL, Java, Godot, Git, GitHub"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
 </p>
 
 ---
