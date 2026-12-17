@@ -46,7 +46,7 @@ Diseño interfaces pensando en las personas que las usan y las construyo con HTM
 | **[Sistema de Ferretería](https://github.com/ALEXANDER242164/sistema-gestion-ferreteria)** | Sistema web de inventario y ventas con patrones de diseño (Strategy, MVC). | Análisis del sistema y diagramas UML (participé con la cuenta @Pao-x). | UML, Java, Spring Boot |
 | **[Sistema de Abarrotes (refactorización)](https://github.com/Luis-villanueva-valdivia/SistemaGestionAbarrotes)** | Refactorización de una app de escritorio de inventario y ventas sin cambiar su comportamiento. | Movimiento de funciones entre objetos, diagrama de clases y Javadoc. | Java, JavaFX, SQLite |
 | **[La Última Milpa](https://github.com/cesardzul-byte/LaUltimaMilpa)** *(prototipo en progreso)* | Juego de supervivencia día/noche en una milpa maya de Yucatán. | **Arte:** guía de estilo visual y recursos gráficos. | Godot 4 |
-| **Animación en Figma** | Práctica de prototipo animado. | Diseño y animación. | Figma |
+| **[Animaciones en Figma](https://github.com/Pao-Parra/animaciones-figma)** | Tres prototipos animados: carrusel de imágenes, entrada de una invitación web y una invitación de boda con animación de objetos. | Diseño, prototipado y animación con Smart Animate. | Figma |
 
 ---
 
